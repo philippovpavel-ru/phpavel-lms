@@ -1,3 +1,4 @@
 .srv/database/
 .git/
 /node_modules/
+project_steps.txt
