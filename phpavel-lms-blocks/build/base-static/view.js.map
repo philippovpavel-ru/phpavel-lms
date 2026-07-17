@@ -1,0 +1,1 @@
+{"version":3,"file":"base-static/view.js","mappings":";;;;AAAAA,OAAO,CAACC,GAAG,CAAE,8CAA+C,CAAC,C","sources":["webpack://phpavel-lms-blocks/./src/base-static/view.js"],"sourcesContent":["console.log( 'Hello World! (from phpavel-lms-blocks block)' );"],"names":["console","log"],"sourceRoot":""}
