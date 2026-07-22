@@ -27,3 +27,7 @@ defined( 'ABSPATH' ) || exit;
 define( 'PHPAVEL_LMS_CORE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'PHPAVEL_LMS_CORE_URL', plugin_dir_url( __FILE__ ) );
 define( 'PHPAVEL_LMS_CORE_VERSION', get_plugin_data( __FILE__ )['Version'] );
+
+require_once PHPAVEL_LMS_CORE_PATH . 'includes/class-plugin.php';
+
+PHPavel_LMS_Core_Plugin::instance();

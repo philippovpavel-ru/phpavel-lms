@@ -1,0 +1,30 @@
+{
+	"name": "phpavel-lms-core",
+	"version": "1.0.0",
+	"description": "Base Learning Management System Core",
+	"author": "Philippov Pavel",
+	"license": "GPL-2.0-or-later",
+	"main": "build/index.js",
+	"scripts": {
+		"build": "wp-scripts build",
+		"format": "wp-scripts format",
+		"lint:js": "wp-scripts lint-js",
+		"packages-update": "wp-scripts packages-update",
+		"start": "wp-scripts start"
+	},
+	"dependencies": {
+		"@wordpress/api-fetch": "latest",
+		"@wordpress/block-editor": "latest",
+		"@wordpress/components": "latest",
+		"@wordpress/core-data": "latest",
+		"@wordpress/data": "latest",
+		"@wordpress/edit-post": "latest",
+		"@wordpress/editor": "latest",
+		"@wordpress/element": "latest",
+		"@wordpress/i18n": "latest",
+		"@wordpress/plugins": "latest"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^33.0.0"
+	}
+}
